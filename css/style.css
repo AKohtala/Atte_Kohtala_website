@@ -400,10 +400,11 @@ button.icon {
   cursor: pointer;
   padding: 0;
   filter: var(--filter);
+  overflow: visible;
 }
 
 .hamburger {
-  overflow: visible; /* Estää kulmien pyöristymisen */
+  overflow: visible;
   width: 100%;
   height: 100%;
   display: block;
