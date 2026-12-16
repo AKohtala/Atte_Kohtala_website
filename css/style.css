@@ -388,10 +388,7 @@ button:active {
 }
 
 button.icon {
-  border-color: #121412;
-  border-style: solid;
-  border-radius: 5px;
-  border-width: 2px;
+  border: none;
   width: 40px;
   height: 40px;
   transition: 0.15s;

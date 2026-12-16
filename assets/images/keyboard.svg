@@ -2,19 +2,36 @@
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
 
 <svg
-   width="210mm"
-   height="210mm"
-   viewBox="0 0 210 210"
+   width="40"
+   height="40"
+   viewBox="0 0 10.583333 10.583333"
    version="1.1"
    id="svg1"
    xmlns="http://www.w3.org/2000/svg"
    xmlns:svg="http://www.w3.org/2000/svg">
   <defs
-     id="defs1" />
+     id="defs1">
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath8">
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:11.1216;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:none;stroke-opacity:1"
+         id="rect9"
+         width="207.0658"
+         height="207.0658"
+         x="-4.6724482"
+         y="3.028547"
+         rx="21.796404"
+         ry="21.796404" />
+    </clipPath>
+  </defs>
   <g
-     id="layer1">
+     id="layer1"
+     transform="matrix(0.0484992,0,0,0.0484992,0.49721782,0.12372571)"
+     style="fill:#000000;fill-opacity:1"
+     clip-path="url(#clipPath8)">
     <rect
-       style="fill:#000000;stroke-width:0.222593"
+       style="fill:#000000;fill-opacity:1;stroke-width:0.222593"
        id="rect1"
        width="171.2178"
        height="30.705193"
@@ -23,7 +40,7 @@
        ry="6.9158044"
        rx="6.9158044" />
     <rect
-       style="fill:#000000;stroke-width:0.222593"
+       style="fill:#000000;fill-opacity:1;stroke-width:0.222593"
        id="rect1-6"
        width="171.2178"
        height="30.705193"
@@ -32,7 +49,7 @@
        ry="6.9158082"
        rx="6.9158082" />
     <rect
-       style="fill:#000000;stroke-width:0.222593"
+       style="fill:#000000;fill-opacity:1;stroke-width:0.222593"
        id="rect3"
        width="171.2178"
        height="30.705193"
@@ -41,4 +58,13 @@
        ry="7.4291973"
        rx="7.4291973" />
   </g>
+  <rect
+     style="fill:none;stroke:#000000;stroke-width:0.539387;stroke-linecap:round;stroke-linejoin:bevel;stroke-dasharray:none;stroke-opacity:1"
+     id="rect2"
+     width="10.042525"
+     height="10.042525"
+     x="0.27060783"
+     y="0.27060783"
+     rx="1.0571082"
+     ry="1.0571082" />
 </svg>
