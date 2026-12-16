@@ -398,6 +398,8 @@ button.icon {
   padding: 0;
   filter: var(--filter);
   overflow: visible;
+  border-radius: 0;
+  -webkit-border-radius:0px;
 }
 
 .hamburger {
