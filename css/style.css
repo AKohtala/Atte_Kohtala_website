@@ -419,7 +419,7 @@ button.icon:hover {
     width: 40px;
     height: 40px;
     transition: 0.15s;
-    display: none;
+    display: block;
     background: transparent;
     cursor: pointer;
     padding: 0;
