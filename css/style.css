@@ -391,7 +391,7 @@ button.icon {
   padding: 0;
   filter: var(--filter);
   overflow: visible;
-  border-radius: 0;
+  border-radius: 0 ip !important;
   -webkit-border-radius:0px;
   -webkit-appearance: none;
   appearance: none;
@@ -425,7 +425,7 @@ button.icon:hover {
     padding: 0;
     filter: var(--filter);
     overflow: visible;
-    border-radius: 0;
+    border-radius: 0 !important;
     -webkit-border-radius:0px;
     -webkit-appearance: none;
     appearance: none;
