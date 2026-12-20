@@ -11,7 +11,7 @@
   <link rel="preload" href="/assets/images/Taitelijakuva-2.webp" as="image" fetchpriority="high">
   <link rel="alternate" hreflang="fi" href="https://attekohtala.fi/"/>
   <link rel="alternate" hreflang="en" href="https://attekohtala.fi/en/"/>
-  <link rel="alternate" hreflang="x-default" href="https://attekohtala.fi/en">
+  <link rel="alternate" hreflang="x-default" href="https://attekohtala.fi/en/">
   <link rel="canonical" href="https://attekohtala.fi/en/" />
 
   <script type="application/ld+json">
@@ -43,7 +43,6 @@
 
   <link rel="preload" href="/fonts/Lora[wght].woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/Inter-Regular.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/css/style.css" as="style">
 
   <link rel="stylesheet" href="/css/style.css">
   <meta name="theme-color" content="#33711c">
@@ -55,24 +54,12 @@
   <meta name="apple-mobile-web-app-title" content="Atte Kohtala" />
   <link rel="manifest" href="/assets/images/site.webmanifest" />
 
-  <script src="/js/darkmode.js"></script>
   <script defer src="/js/navigation.js"></script>
-
-  <script>
-    function opening() {
-      var x = document.getElementById("funk-menneet");
-      if (x.className === "menneet-lista") {
-        x.className += " visible";
-      } else {
-        x.className = "menneet-lista";
-      }
-    } 
-  </script>
 
   <meta property="og:title" content="Atte Kohtala" />
   <meta property="og:description" content="Atte Kohtala &ndash; pianist and photographer." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://attekohtala.fi/" />
+  <meta property="og:url" content="https://attekohtala.fi/en/" />
   <meta property="og:image" content="https://attekohtala.fi/assets/images/Taitelijakuva-2.webp" />
 </head>
 <body>
@@ -105,16 +92,16 @@
         </a>
 
         <div class="links">
-          <a class="socialmedialink" data-simple-event="IG_click" href="https://www.instagram.com/akohtala/" target="_blank">
+          <a class="socialmedialink" data-simple-event="IG_click" href="https://www.instagram.com/akohtala/" target="_blank" rel="noopener noreferrer">
             <img class="socialimg" src="/assets/images/social/Instagram.webp" alt="Instagram">
           </a>
-          <a class="socialmedialink" data-simple-event="FB_click" href="https://www.facebook.com/attekohtalafinland/" target="_blank">
+          <a class="socialmedialink" data-simple-event="FB_click" href="https://www.facebook.com/attekohtalafinland/" target="_blank" rel="noopener noreferrer">
             <img class="socialimg" src="/assets/images/social/Facebook.webp" alt="Facebook">
           </a>
-          <a class="socialmedialink" data-simple-event="BS_click" href="https://bsky.app/profile/attekohtala.fi" target="_blank">
+          <a class="socialmedialink" data-simple-event="BS_click" href="https://bsky.app/profile/attekohtala.fi" target="_blank" rel="noopener noreferrer">
             <img class="socialimg" src="/assets/images/social/Bluesky.svg" alt="Bluesky">
           </a>
-          <a class="socialmedialink" data-simple-event="GH_click" href="https://www.github.com/akohtala/" target="_blank">
+          <a class="socialmedialink" data-simple-event="GH_click" href="https://www.github.com/akohtala/" target="_blank" rel="noopener noreferrer">
             <img class="githubimg" src="/assets/images/social/Github.svg" alt="Github">
           </a>
         </div>
@@ -142,136 +129,137 @@
 
       <figure class="image-home-2">
         <img width="1000" height="667" src="/assets/images/Yleisoa.webp" alt="Atte Kohtala soittamassa pianoa" decoding="async">
-        <figcaption class="tekijänoikeus-vasen">&copy; <a data-simple-event="Paavo_click" href="https://www.instagram.com/nenonenpaavo/" target="_blank" class="textlink-gray">Paavo Nenonen</a></figcaption>
+        <figcaption class="tekijanoikeus-vasen">&copy; <a data-simple-event="Paavo_click" href="https://www.instagram.com/nenonenpaavo/" target="_blank" class="textlink-gray">Paavo Nenonen</a></figcaption>
       </figure>
     </section>
 
     <!-- <section class="tulevat-konsertit">
-      <h1 class="upcoming-concerts" id="upcoming-concerts">Upcoming concerts</h1>
+      <h2 class="upcoming-concerts" id="upcoming-concerts">Upcoming concerts</h2>
 
       <div class="concert">
         <p class="date">Wed 5.8.2026, 18:00</p>
         <h2>Young talents: Instrument Academies concert</h2>
         <h3>Mikkeli Music Festival</h3>
         <p class="concert_organiser">Mikaeli, Mikkeli, Finland</p>
-        <a class="nappi" data-simple-event="Mikkeli" href="https://mikkelinmusiikkijuhlat.fi/en/ohjelma/nuorta-voimaa-soitinakatemioiden-konsertti" target="_blank">Link</a>
+        <a class="nappi" data-simple-event="Mikkeli" href="https://mikkelinmusiikkijuhlat.fi/en/ohjelma/nuorta-voimaa-soitinakatemioiden-konsertti" target="_blank" rel="noopener noreferrer">Link</a>
       </div>
     </section> -->
   
     <section class="menneet">
-        <h2 id="menneet-konsertit">Past performances</h2>
+      <h2 id="past-performances">Past performances</h2>
 
-        <button class="nappi katso" onclick="opening()">Open/Close</button>
+      <details>
+        <summary class="nappi katso">Events</summary>
 
-        <div class="menneet-lista" id="funk-menneet">
           <div class="laatikko">
 
             <h3>2026</h3>
               <div class="lista-konserteista">
-                <p><strong class="text-date">3.10.</strong> &ndash; Autumn Concert (Klaukkala, Finland)</p>
-                <p><strong class="text-date">20.9.</strong> &ndash; Private event</p>
-                <p><strong class="text-date">6.9.</strong> &ndash; Private event</p>
-                <p><strong class="text-date">5.8.</strong> &ndash; Mikkeli Music Festival: Nuorta voimaa: Instrument Academies' Concert (Mikkeli, Finland, Finland)</p>
-                <p><strong class="text-date">29.7.</strong> &ndash; Mänttä Music Festival: Young Artists of the Festival (Mänttä, Finland)</p>
-                <p><strong class="text-date">28.7.</strong> &ndash; Mänttä Music Festival: Festival Head Start (Mänttä, Finland)</p>
-                <p><strong class="text-date">17.7.</strong> &ndash; Paavali Jumppanen's masterclass final concert (Savonlinna, Finland)</p>
-                <p><strong class="text-date">7.6.</strong> &ndash; Concert (Savonlinna, Finland)</p>
-                <p><strong class="text-date">3.6.</strong> &ndash; The Riihimäki Summer Concert Series: Stop at Puistonkulma (Riihimäki, Finland)</p>
-                <p><strong class="text-date">2.6.</strong> &ndash; The Riihimäki Summer Concert Series: The Youth Piano Academy Finland (Riihimäki, Finland)</p>
-                <p><strong class="text-date">26.5.</strong> &ndash; Concert (Helsinki, Finland)</p>
-                <p><strong class="text-date">22.5.</strong> &ndash; Private event</p>
-                <p><strong class="text-date">15.5.</strong> &ndash; The Youth Piano Academy Finland (Maarianhamina, Finland)</p>
-                <p><strong class="text-date">5.5.</strong> &ndash; Graduation concert (Savonlinna, Finland)</p>
-                <p><strong class="text-date">26.4.</strong> &ndash; Concert (Helsinki, Finland)</p>
-                <p><strong class="text-date">17.4.</strong> &ndash; The Youth Piano Academy Finland (Oulu, Finland)</p>
-                <p><strong class="text-date">9.4.</strong> &ndash; Class concert (Rebekka Angervo) (Espoo, Finland)</p>
-                <p><strong class="text-date">23.1.</strong> &ndash; Class concert (Rebekka Angervo) (Espoo, Finland)</p>
-                <p><strong class="text-date">9.1.</strong> &ndash; The Youth Piano Academy Finland (Turku, Finland)</p>
+                <p><strong class="text-date"><time datetime="2026-12-18">18.12.</time></strong> &ndash; Chamber music matinee (Helsinki, Finland)</p>
+                <p><strong class="text-date"><time datetime="2026-10-03">3.10.</time></strong> &ndash; Autumn Concert (Klaukkala, Finland)</p>
+                <p><strong class="text-date"><time datetime="2026-09-20">20.9.</time></strong> &ndash; Private event</p>
+                <p><strong class="text-date"><time datetime="2026-09-06">6.9.</time></strong> &ndash; Private event</p>
+                <p><strong class="text-date"><time datetime="2026-08-05">5.8.</time></strong> &ndash; Mikkeli Music Festival: Nuorta voimaa: Instrument Academies' Concert (Mikkeli, Finland, Finland)</p>
+                <p><strong class="text-date"><time datetime="2026-07-29">29.7.</time></strong> &ndash; Mänttä Music Festival: Young Artists of the Festival (Mänttä, Finland)</p>
+                <p><strong class="text-date"><time datetime="2026-07-28">28.7.</time></strong> &ndash; Mänttä Music Festival: Festival Head Start (Mänttä, Finland)</p>
+                <p><strong class="text-date"><time datetime="2026-07-17">17.7.</time></strong> &ndash; Paavali Jumppanen's masterclass final concert (Savonlinna, Finland)</p>
+                <p><strong class="text-date"><time datetime="2026-06-07">7.6.</time></strong> &ndash; Concert (Savonlinna, Finland)</p>
+                <p><strong class="text-date"><time datetime="2026-06-03">3.6.</time></strong> &ndash; The Riihimäki Summer Concert Series: Stop at Puistonkulma (Riihimäki, Finland)</p>
+                <p><strong class="text-date"><time datetime="2026-06-02">2.6.</time></strong> &ndash; The Riihimäki Summer Concert Series: The Youth Piano Academy Finland (Riihimäki, Finland)</p>
+                <p><strong class="text-date"><time datetime="2026-05-26">26.5.</time></strong> &ndash; Concert (Helsinki, Finland)</p>
+                <p><strong class="text-date"><time datetime="2026-05-22">22.5.</time></strong> &ndash; Private event</p>
+                <p><strong class="text-date"><time datetime="2026-05-15">15.5.</time></strong> &ndash; The Youth Piano Academy Finland (Maarianhamina, Finland)</p>
+                <p><strong class="text-date"><time datetime="2026-05-05">5.5.</time></strong> &ndash; Graduation concert (Savonlinna, Finland)</p>
+                <p><strong class="text-date"><time datetime="2026-04-26">26.4.</time></strong> &ndash; Concert (Helsinki, Finland)</p>
+                <p><strong class="text-date"><time datetime="2026-04-17">17.4.</time></strong> &ndash; The Youth Piano Academy Finland (Oulu, Finland)</p>
+                <p><strong class="text-date"><time datetime="2026-04-09">9.4.</time></strong> &ndash; Class concert (Rebekka Angervo) (Espoo, Finland)</p>
+                <p><strong class="text-date"><time datetime="2026-01-23">23.1.</time></strong> &ndash; Class concert (Rebekka Angervo) (Espoo, Finland)</p>
+                <p><strong class="text-date"><time datetime="2026-01-09">9.1.</time></strong> &ndash; The Youth Piano Academy Finland (Turku, Finland)</p>
               </div>     
               
             <h3>2025</h3>
               <div class="lista-konserteista">
-                <p><strong class="text-date">13.12.</strong> &ndash; The Youth Piano Academy Finland (etäkonsertti)</p>
-                <p><strong class="text-date">18.11.</strong> &ndash; Concert organized by high school (Helsinki, Finland)</p>
-                <p><strong class="text-date">2.11.</strong> &ndash; Instrument Academies (Kauniainen, Finland)</p>
-                <p><strong class="text-date">1.11.</strong> &ndash; Instrument Academies: Masterclass concert (Kauniainen, Finland)</p>
-                <p><strong class="text-date">28.10.</strong> &ndash; Lukion konsertti (Helsinki, Finland)</p>
-                <p><strong class="text-date">3.10.</strong> &ndash; The Youth Piano Academy Finland (Rauma, Finland)</p>
-                <p><strong class="text-date">19.9.</strong> &ndash; PianoEspoo: The Youth Piano Academy Finland (Espoo, Finland)</p>
-                <p><strong class="text-date">29.7.</strong> &ndash; Mänttä Music Festival: Festival Head Start (Mänttä, Finland)</p>
-                <p><strong class="text-date">30.6.</strong> &ndash; Piano Competition Città di San Donà di Piave (San Donà di Piave, Venice, Italy)</p>
-                <p><strong class="text-date">27.6.</strong> &ndash; Concert (Rebekka Angervo) (Espoo, Finland)</p>
-                <p><strong class="text-date">7.5.</strong> &ndash; Kevään maisemia (Savonlinna Quartet) (Kesälahti, Finland)</p>
-                <p><strong class="text-date">6.5.</strong> &ndash; Kevään maisemia (Savonlinna Quartet) (Savonlinna, Finland)</p>
-                <p><strong class="text-date">26.4.</strong> &ndash; The Youth Piano Academy Finland (Espoo, Finland)</p>
-                <p><strong class="text-date">13.4.</strong> &ndash; Nordic Junior Piano Competition (Arvika, Sweden)</p>
-                <p><strong class="text-date">28.4.</strong> &ndash; The Youth Piano Academy Finland (Kuopio, Finland)</p>
-                <p><strong class="text-date">7.3.</strong> &ndash; The Youth Piano Academy Finland (Vaasa, Finland)</p>
-                <p><strong class="text-date">1.2.</strong> &ndash; Mikkeli XI Piano Review (Mikkeli, Finland)</p>
-                <p><strong class="text-date">24.1.</strong> &ndash; XIII Leevi Madetoja Piano Competition: Final (Oulu, Finland)</p>
-                <p><strong class="text-date">21.1.</strong> &ndash; XIII Leevi Madetoja Piano Competition: 2. round (Oulu, Finland)</p>
-                <p><strong class="text-date">20.1.</strong> &ndash; XIII Leevi Madetoja Piano Competition: 1. round (Oulu, Finland)</p>
-                <p><strong class="text-date">10.1.</strong> &ndash; The Youth Piano Academy Finland (Pori, Finland)</p>
-                <p><strong class="text-date">5.1.</strong> &ndash; Concert (Vantaa, Finland)</p>
+                <p><strong class="text-date"><time datetime="2025-12-13">13.12.</time></strong> &ndash; The Youth Piano Academy Finland (etäkonsertti)</p>
+                <p><strong class="text-date"><time datetime="2025-11-18">18.11.</time></strong> &ndash; Concert organized by high school (Helsinki, Finland)</p>
+                <p><strong class="text-date"><time datetime="2025-11-02">2.11.</time></strong> &ndash; Instrument Academies (Kauniainen, Finland)</p>
+                <p><strong class="text-date"><time datetime="2025-11-01">1.11.</time></strong> &ndash; Instrument Academies: Masterclass concert (Kauniainen, Finland)</p>
+                <p><strong class="text-date"><time datetime="2025-10-28">28.10.</time></strong> &ndash; Lukion konsertti (Helsinki, Finland)</p>
+                <p><strong class="text-date"><time datetime="2025-10-03">3.10.</time></strong> &ndash; The Youth Piano Academy Finland (Rauma, Finland)</p>
+                <p><strong class="text-date"><time datetime="2025-09-19">19.9.</time></strong> &ndash; PianoEspoo: The Youth Piano Academy Finland (Espoo, Finland)</p>
+                <p><strong class="text-date"><time datetime="2025-07-29">29.7.</time></strong> &ndash; Mänttä Music Festival: Festival Head Start (Mänttä, Finland)</p>
+                <p><strong class="text-date"><time datetime="2025-06-30">30.6.</time></strong> &ndash; Piano Competition Città di San Donà di Piave (San Donà di Piave, Venice, Italy)</p>
+                <p><strong class="text-date"><time datetime="2025-06-27">27.6.</time></strong> &ndash; Concert (Rebekka Angervo) (Espoo, Finland)</p>
+                <p><strong class="text-date"><time datetime="2025-05-07">7.5.</time></strong> &ndash; Kevään maisemia (Savonlinna Quartet) (Kesälahti, Finland)</p>
+                <p><strong class="text-date"><time datetime="2025-05-06">6.5.</time></strong> &ndash; Kevään maisemia (Savonlinna Quartet) (Savonlinna, Finland)</p>
+                <p><strong class="text-date"><time datetime="2025-04-26">26.4.</time></strong> &ndash; The Youth Piano Academy Finland (Espoo, Finland)</p>
+                <p><strong class="text-date"><time datetime="2025-04-13">13.4.</time></strong> &ndash; Nordic Junior Piano Competition (Arvika, Sweden)</p>
+                <p><strong class="text-date"><time datetime="2025-04-28">28.4.</time></strong> &ndash; The Youth Piano Academy Finland (Kuopio, Finland)</p>
+                <p><strong class="text-date"><time datetime="2025-03-07">7.3.</time></strong> &ndash; The Youth Piano Academy Finland (Vaasa, Finland)</p>
+                <p><strong class="text-date"><time datetime="2025-02-01">1.2.</time></strong> &ndash; Mikkeli XI Piano Review (Mikkeli, Finland)</p>
+                <p><strong class="text-date"><time datetime="2025-01-24">24.1.</time></strong> &ndash; XIII Leevi Madetoja Piano Competition: Final (Oulu, Finland)</p>
+                <p><strong class="text-date"><time datetime="2025-01-21">21.1.</time></strong> &ndash; XIII Leevi Madetoja Piano Competition: 2. round (Oulu, Finland)</p>
+                <p><strong class="text-date"><time datetime="2025-01-20">20.1.</time></strong> &ndash; XIII Leevi Madetoja Piano Competition: 1. round (Oulu, Finland)</p>
+                <p><strong class="text-date"><time datetime="2025-01-10">10.1.</time></strong> &ndash; The Youth Piano Academy Finland (Pori, Finland)</p>
+                <p><strong class="text-date"><time datetime="2025-01-05">5.1.</time></strong> &ndash; Concert (Vantaa, Finland)</p>
               </div>
 
             <h3>2024</h3>
               <div class="lista-konserteista">
-                  <p><strong class="text-date">13.12.</strong> &ndash; The Youth Piano Academy Finland (Kajaani, Finland)</p>
-                  <p><strong class="text-date">8.11.</strong> &ndash; The Youth Piano Academy Finland (Kouvola, Finland)</p>
-                  <p><strong class="text-date">16.10.</strong> &ndash; Savonlinna Music and Dance Institute (Savonlinna, Finland)</p>
-                  <p><strong class="text-date">20.9.</strong> &ndash; The Youth Piano Academy Finland (Pori, Finland)</p>
-                  <p><strong class="text-date">30.7.</strong> &ndash; Mänttä Music Festival: Festival Head Start (Mänttä, Finland)</p>
-                  <p><strong class="text-date">18.7.</strong> &ndash; Paavali Jumppanen's masterclass final concert (Savonlinna, Finland)</p>
-                  <p><strong class="text-date">7.6.</strong> &ndash; The Riihimäki Summer Concert Series: Romanimusiikin liepeiltä (Riihimäki, Finland)</p>
-                  <p><strong class="text-date">3.5.</strong> &ndash; The Youth Piano Academy Finland (Kouvola, Finland)</p>
-                  <p><strong class="text-date">21.4.</strong> &ndash; Chamber music concert (Helsinki, Finland)</p>
-                  <p><strong class="text-date">6.4.</strong> &ndash; Kuopio X Piano Competition (Kuopio, Finland)</p>
-                  <p><strong class="text-date">28.3.</strong> &ndash; Concert (Rebekka Angervo) (Espoo, Finland)</p>
-                  <p><strong class="text-date">24.3.</strong> &ndash; The Youth Piano Academy Finland (Savonlinna, Finland)</p>
-                  <p><strong class="text-date">16.3.</strong> &ndash; Violin and Piano Music from Baroque to Modernism (Kajaani, Finland)</p>
-                  <p><strong class="text-date">20.2.</strong> &ndash; Timantteja hangella (Savonlinnan musiikki- ja tanssiopisto) (Savonlinna, Finland)</p>
-                  <p><strong class="text-date">16.2.</strong> &ndash; Concert (Riihimäki, Finland)</p>
-                  <p><strong class="text-date">2.2</strong> &ndash; The Youth Piano Academy Finland (Laitila, Finland)</p>
-                  <p><strong class="text-date">25.1.</strong> &ndash; Event organized by high school (Helsinki, Finland)</p>
-                  <p><strong class="text-date">21.1.</strong> &ndash; Concert (Vantaa, Finland)</p>
-                  <p><strong class="text-date">4.1.</strong> &ndash; IV Talvikamari (Savonlinna, Finland)</p>
+                  <p><strong class="text-date"><time datetime="2024-12-13">13.12.</time></strong> &ndash; The Youth Piano Academy Finland (Kajaani, Finland)</p>
+                  <p><strong class="text-date"><time datetime="2024-11-08">8.11.</time></strong> &ndash; The Youth Piano Academy Finland (Kouvola, Finland)</p>
+                  <p><strong class="text-date"><time datetime="2024-10-16">16.10.</time></strong> &ndash; Savonlinna Music and Dance Institute (Savonlinna, Finland)</p>
+                  <p><strong class="text-date"><time datetime="2024-09-20">20.9.</time></strong> &ndash; The Youth Piano Academy Finland (Pori, Finland)</p>
+                  <p><strong class="text-date"><time datetime="2024-07-30">30.7.</time></strong> &ndash; Mänttä Music Festival: Festival Head Start (Mänttä, Finland)</p>
+                  <p><strong class="text-date"><time datetime="2024-07-18">18.7.</time></strong> &ndash; Paavali Jumppanen's masterclass final concert (Savonlinna, Finland)</p>
+                  <p><strong class="text-date"><time datetime="2024-06-07">7.6.</time></strong> &ndash; The Riihimäki Summer Concert Series: Romanimusiikin liepeiltä (Riihimäki, Finland)</p>
+                  <p><strong class="text-date"><time datetime="2024-05-03">3.5.</time></strong> &ndash; The Youth Piano Academy Finland (Kouvola, Finland)</p>
+                  <p><strong class="text-date"><time datetime="2024-04-21">21.4.</time></strong> &ndash; Chamber music concert (Helsinki, Finland)</p>
+                  <p><strong class="text-date"><time datetime="2024-04-06">6.4.</time></strong> &ndash; Kuopio X Piano Competition (Kuopio, Finland)</p>
+                  <p><strong class="text-date"><time datetime="2024-03-28">28.3.</time></strong> &ndash; Concert (Rebekka Angervo) (Espoo, Finland)</p>
+                  <p><strong class="text-date"><time datetime="2024-03-24">24.3.</time></strong> &ndash; The Youth Piano Academy Finland (Savonlinna, Finland)</p>
+                  <p><strong class="text-date"><time datetime="2024-03-16">16.3.</time></strong> &ndash; Violin and Piano Music from Baroque to Modernism (Kajaani, Finland)</p>
+                  <p><strong class="text-date"><time datetime="2024-02-20">20.2.</time></strong> &ndash; Timantteja hangella (Savonlinnan musiikki- ja tanssiopisto) (Savonlinna, Finland)</p>
+                  <p><strong class="text-date"><time datetime="2024-02-16">16.2.</time></strong> &ndash; Concert (Riihimäki, Finland)</p>
+                  <p><strong class="text-date"><time datetime="2024-02-02">2.2</time></strong> &ndash; The Youth Piano Academy Finland (Laitila, Finland)</p>
+                  <p><strong class="text-date"><time datetime="2024-01-25">25.1.</time></strong> &ndash; Event organized by high school (Helsinki, Finland)</p>
+                  <p><strong class="text-date"><time datetime="2024-01-21">21.1.</time></strong> &ndash; Concert (Vantaa, Finland)</p>
+                  <p><strong class="text-date"><time datetime="2024-01-04">4.1.</time></strong> &ndash; IV Talvikamari (Savonlinna, Finland)</p>
                 </div>
 
             <h3>2023</h3>
                 <div class="lista-konserteista">
-                  <p><strong class="text-date">18.11.</strong> &ndash; Fall Conference for Biology and Geography Teachers (Helsinki, Finland)</p>
-                  <p><strong class="text-date">11.11.</strong> &ndash; The Youth Piano Academy Finland (Tallinna, Estonia)</p>
-                  <p><strong class="text-date">14.10.</strong> &ndash; Private event</p>
-                  <p><strong class="text-date">12.10.</strong> &ndash; Event organized by high school (Helsinki, Finland)</p>
-                  <p><strong class="text-date">11.10.</strong> &ndash; Young Soloists' Concert (Savonlinna, Finland)</p>
-                  <p><strong class="text-date">23.9.</strong> &ndash; The Youth Piano Academy Finland (Espoo, Finland)</p>
-                  <p><strong class="text-date">14.9.</strong> &ndash; Event organized by high school (Helsinki, Finland)</p>
-                  <p><strong class="text-date">1.8.</strong> &ndash; Mänttä Music Festival: Festival Head Start (Mänttä, Finland)</p>
-                  <p><strong class="text-date">6.7.</strong> &ndash; Kesäillan sävel (Kerimäki, Finland)</p>
-                  <p><strong class="text-date">17.6.</strong> &ndash; XXIV International Academic Music Competition Jūrmala 2023 for Piano: Final Concert and Awards Ceremony (Jūrmala, Latvia)</p>
-                  <p><strong class="text-date">16.6.</strong> &ndash; XXIV International Academic Music Competition Jūrmala 2023 for Piano: Final (Jūrmala, Latvia)</p>
-                  <p><strong class="text-date">14.6.</strong> &ndash; XXIV International Academic Music Competition Jūrmala 2023 for Piano: 1. round (Jūrmala, Latvia)</p>
-                  <p><strong class="text-date">31.5.</strong> &ndash; SLMO:n kevätjuhla (Savonlinna, Finland)</p>
-                  <p><strong class="text-date">22.5.</strong> &ndash; Concert (Savonlinna, Finland)</p>
-                  <p><strong class="text-date">19.5.</strong> &ndash; The Youth Piano Academy Finland (Turku, Finland)</p>
-                  <p><strong class="text-date">11.5.</strong> &ndash; Event organized by school (Savonlinna, Finland)</p>
-                  <p><strong class="text-date">10.5.</strong> &ndash; Concert (Savonlinna, Finland)</p>
-                  <p><strong class="text-date">14.4.</strong> &ndash; Huhtikuisia säveliä (Savonlinna, Finland)</p>
-                  <p><strong class="text-date">5.4.</strong> &ndash; Concert (Savonlinna, Finland)</p>
-                  <p><strong class="text-date">28.3.</strong> &ndash; Concert (Savonlinna, Finland)</p>
-                  <p><strong class="text-date">11.3.</strong> &ndash; Private event</p>
-                  <p><strong class="text-date">5.3.</strong> &ndash; The Youth Piano Academy Finland (Savonlinna, Finland)</p>
+                  <p><strong class="text-date"><time datetime="2023-11-18">18.11.</time></strong> &ndash; Fall Conference for Biology and Geography Teachers (Helsinki, Finland)</p>
+                  <p><strong class="text-date"><time datetime="2023-11-11">11.11.</time></strong> &ndash; The Youth Piano Academy Finland (Tallinna, Estonia)</p>
+                  <p><strong class="text-date"><time datetime="2023-10-14">14.10.</time></strong> &ndash; Private event</p>
+                  <p><strong class="text-date"><time datetime="2023-10-12">12.10.</time></strong> &ndash; Event organized by high school (Helsinki, Finland)</p>
+                  <p><strong class="text-date"><time datetime="2023-10-11">11.10.</time></strong> &ndash; Young Soloists' Concert (Savonlinna, Finland)</p>
+                  <p><strong class="text-date"><time datetime="2023-09-23">23.9.</time></strong> &ndash; The Youth Piano Academy Finland (Espoo, Finland)</p>
+                  <p><strong class="text-date"><time datetime="2023-09-14">14.9.</time></strong> &ndash; Event organized by high school (Helsinki, Finland)</p>
+                  <p><strong class="text-date"><time datetime="2023-08-01">1.8.</time></strong> &ndash; Mänttä Music Festival: Festival Head Start (Mänttä, Finland)</p>
+                  <p><strong class="text-date"><time datetime="2023-07-06">6.7.</time></strong> &ndash; Kesäillan sävel (Kerimäki, Finland)</p>
+                  <p><strong class="text-date"><time datetime="2023-06-17">17.6.</time></strong> &ndash; XXIV International Academic Music Competition Jūrmala 2023 for Piano: Final Concert and Awards Ceremony (Jūrmala, Latvia)</p>
+                  <p><strong class="text-date"><time datetime="2023-06-16">16.6.</time></strong> &ndash; XXIV International Academic Music Competition Jūrmala 2023 for Piano: Final (Jūrmala, Latvia)</p>
+                  <p><strong class="text-date"><time datetime="2023-06-14">14.6.</time></strong> &ndash; XXIV International Academic Music Competition Jūrmala 2023 for Piano: 1. round (Jūrmala, Latvia)</p>
+                  <p><strong class="text-date"><time datetime="2023-05-31">31.5.</time></strong> &ndash; SLMO:n kevätjuhla (Savonlinna, Finland)</p>
+                  <p><strong class="text-date"><time datetime="2023-05-22">22.5.</time></strong> &ndash; Concert (Savonlinna, Finland)</p>
+                  <p><strong class="text-date"><time datetime="2023-05-19">19.5.</time></strong> &ndash; The Youth Piano Academy Finland (Turku, Finland)</p>
+                  <p><strong class="text-date"><time datetime="2023-05-11">11.5.</time></strong> &ndash; Event organized by school (Savonlinna, Finland)</p>
+                  <p><strong class="text-date"><time datetime="2023-05-10">10.5.</time></strong> &ndash; Concert (Savonlinna, Finland)</p>
+                  <p><strong class="text-date"><time datetime="2023-04-14">14.4.</time></strong> &ndash; Huhtikuisia säveliä (Savonlinna, Finland)</p>
+                  <p><strong class="text-date"><time datetime="2023-04-05">5.4.</time></strong> &ndash; Concert (Savonlinna, Finland)</p>
+                  <p><strong class="text-date"><time datetime="2023-03-28">28.3.</time></strong> &ndash; Concert (Savonlinna, Finland)</p>
+                  <p><strong class="text-date"><time datetime="2023-03-11">11.3.</time></strong> &ndash; Private event</p>
+                  <p><strong class="text-date"><time datetime="2023-03-05">5.3.</time></strong> &ndash; The Youth Piano Academy Finland (Savonlinna, Finland)</p>
                 </div>
-          </div>
-        </div>
+            </div>
+        </details>
 
       </section>
     
     <section class="home-3">
       <figure>
           <img width="1000" height="667" src="/assets/images/Riihimaki.webp" alt="Atte Kohtala soittamassa pianoa" loading="lazy" decoding="async">
-          <figcaption class="tekijänoikeus">&copy; Ilkka Karppanen</figcaption>
+          <figcaption class="tekijanoikeus">&copy; Ilkka Karppanen</figcaption>
       </figure>
     </section>
 

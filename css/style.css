@@ -10,7 +10,7 @@
 @font-face { font-family: "Inter"; font-style: italic; font-weight: 400; font-display: swap; src: url("/fonts/Inter-Italic.woff2") format("woff2"); }
 @font-face { font-family: "Inter"; font-style: normal; font-weight: 700; font-display: swap; src: url("/fonts/Inter-Bold.woff2") format("woff2"); }
 
-:root, [data-theme="light"] {
+:root {
   --primary-color: #33711c;
   --bg-color: #F9F9F7;
   --text-color: #1A1A1A;
@@ -21,14 +21,19 @@
   --light-grey: #F3F4F6;
   --filter: invert(0%);
   --primary-color-text: #33711c;
+  --muted-text-color: rgb(80, 80, 80);
 }
-[data-theme="dark"] {
-  --bg-color: #121412;
-  --text-color: #E5E7EB;
-  --border-color: #2D2F2D;
-  --light-grey: #1a1f27;
-  --filter: invert(100%);
-  --primary-color-text: #E5E7EB;
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-color: #121412;
+    --text-color: #E5E7EB;
+    --border-color: #2D2F2D;
+    --light-grey: #1a1f27;
+    --filter: invert(100%);
+    --primary-color-text: #E5E7EB;
+    --muted-text-color: rgb(188, 190, 194);
+  }
 }
 
 * {
@@ -76,12 +81,12 @@ p {
 
 .textlink-gray {
   text-decoration: none;
-  color: rgb(80, 80, 80);
+  color: var(--muted-text-color);
   transition: 0.15s;
 }
 
 .textlink-gray:hover {
-  color: rgb(80, 80, 80);
+  color: var(--muted-text-color);
 }
 
 
@@ -151,16 +156,16 @@ li::marker {
   margin-bottom: 1rem;
 }
 
-.tekijänoikeus {
+.tekijanoikeus {
   text-align: right;
-  color: rgb(80, 80, 80);
+  color: var(--muted-text-color);
   font-style: normal;
   margin-bottom: 1rem;
 }
 
-.tekijänoikeus-vasen {
+.tekijanoikeus-vasen {
   text-align: left;
-  color: rgb(80, 80, 80);
+  color: var(--muted-text-color);
   font-style: normal;
   margin-bottom: 1rem;
 }
@@ -269,7 +274,6 @@ button:active {
 .socialmedialink {
   display: inline-flex;
   align-items: center;
-  justify-items: center;
   border-radius: 12px;
   border-style: solid;
   border-color: var(--primary-color);
@@ -391,7 +395,7 @@ button.icon {
   padding: 0;
   filter: var(--filter);
   overflow: visible;
-  border-radius: 0 ip !important;
+  border-radius: 0 !important;
   -webkit-border-radius:0px;
   -webkit-appearance: none;
   appearance: none;
@@ -415,20 +419,7 @@ button.icon:hover {
   }
 
   button.icon {
-    border: none;
-    width: 40px;
-    height: 40px;
-    transition: 0.15s;
     display: block;
-    background: transparent;
-    cursor: pointer;
-    padding: 0;
-    filter: var(--filter);
-    overflow: visible;
-    border-radius: 0 !important;
-    -webkit-border-radius:0px;
-    -webkit-appearance: none;
-    appearance: none;
   }
 
   .hamburger {
@@ -459,10 +450,6 @@ button.icon:hover {
 }
 
 .footer {
-  grid-template-areas: 
-    "logo"
-    "mid-footer"
-    "copyright";
   margin-top: 20px;
   padding: 20px;
   text-align: center;
@@ -652,7 +639,7 @@ button.icon:hover {
   font-weight: 700;
   font-size: 1rem;
   display: inline-block;
-  width: 1fr;
+  width: 100%;
   height: 50px;
   padding: 5px;
   background-color: var(--bg-color);
@@ -666,7 +653,7 @@ button.icon:hover {
   font-weight: 700;
   font-size: 1rem;
   display: inline-block;
-  width: 1fr;
+  width: 100%;
   height: 100px;
   padding: 5px;
   background-color: var(--bg-color);
@@ -709,3 +696,10 @@ button.icon:hover {
   text-align: center;
 }
 
+summary {
+  list-style: none;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
