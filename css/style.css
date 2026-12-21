@@ -596,7 +596,7 @@ button.icon:hover {
   background-color: var(--light-grey);
   border-radius: 15px;
   padding: 0.25rem 1rem;
-  margin-bottom: 2rem;
+  margin-bottom: 14px;
 }
 
 .katso {
