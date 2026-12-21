@@ -559,7 +559,7 @@ button.icon:hover {
   border-style: solid;
   padding: 1rem;
   margin: 0 auto;
-  border-radius: 1rem;;
+  border-radius: 1rem;
   margin-top: 30px;
 }
 
@@ -578,6 +578,10 @@ button.icon:hover {
   margin-bottom: 0;
 }
 
+.border {
+  border-style: solid;
+  border-radius: 1rem;
+}
 
 .menneet-lista {
   display: none;
@@ -691,9 +695,19 @@ button.icon:hover {
 }
 
 summary {
+  font-family: 'Lora', serif;
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+
+details[open] summary {
+  margin-bottom: 1rem;
+}
+
+/* summary {
   list-style: none;
 }
 
 summary::-webkit-details-marker {
   display: none;
-}
+} */
