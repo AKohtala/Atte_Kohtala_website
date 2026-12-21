@@ -703,11 +703,3 @@ summary {
 details[open] summary {
   margin-bottom: 1rem;
 }
-
-/* summary {
-  list-style: none;
-}
-
-summary::-webkit-details-marker {
-  display: none;
-} */
